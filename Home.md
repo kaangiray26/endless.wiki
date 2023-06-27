@@ -1,6 +1,6 @@
 ## Object types
 ```
-type post = {
+type Post = {
     title: string,
     author: string,
     url: string,
